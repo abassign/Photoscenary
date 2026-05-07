@@ -1091,8 +1091,8 @@ function photoscenary(args)
         println("\nThe program get localization is in TILE mode")
         if centralPointRadiusDistance == 0.0 centralPointRadiusDistance = 10.0 end
         if parsedArgs["tile"] > 20
-            centralPointLon = coordFromIndex(parsedArgs["tile"])[1]
-            centralPointLat = coordFromIndex(parsedArgs["tile"])[2]
+            centralPointLon = Commons.coordFromIndex(parsedArgs["tile"])[1]
+            centralPointLat = Commons.coordFromIndex(parsedArgs["tile"])[2]
             routeList = push!(routeList,(centralPointLat,centralPointLon))
             routeListSize = 1
         else
